@@ -1,5 +1,5 @@
 {
-  "name": "eco-defense-event-ledger",
+  "name": "@eco/defense-event-ledger",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
